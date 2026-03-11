@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 6302521578457697118}
   - component: {fileID: 879742887202679805}
   - component: {fileID: 4797375386786246152}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Enemy
   m_TagString: Enemy
   m_Icon: {fileID: 0}
@@ -204,5 +204,6 @@ MonoBehaviour:
   timer: 1
   waitTime: 1
   speed: 2
+  type: 0
   animator: {fileID: 2665328477102658534}
-  gameManager: {fileID: 0}
+  deathSprite: {fileID: -1050230007, guid: a9196b4087b947648a7cc348c3e3ff75, type: 3}
